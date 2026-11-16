@@ -21,8 +21,9 @@ in
   nix.optimise.automatic = true;
   nix.optimise.dates = [ "03:45" ];
   nixpkgs.config.permittedInsecurePackages = [
-     "mbedtls-2.28.10"
-     "qtwebengine-5.15.19"
+     # "mbedtls-2.28.10"
+     # "qtwebengine-5.15.19"
+     "python3.13-python-jose-3.5.0"
   ];
   nix.settings.tarball-ttl = 86400;
   nix.settings = {

@@ -328,14 +328,15 @@ in
     pdfsam-basic
     pdsh
     peek
-    pgadmin4-desktopmode
+    # pgadmin4-desktopmode
     pinta
     pkgsCross.avr.buildPackages.gcc
     platformio
     playwright
     playwright-driver
     poppler-utils
-    postgresql_16
+    # postgresql_18
+    postgresql
     proto-contrib
     protoc-gen-go
     protoc-gen-go-grpc
