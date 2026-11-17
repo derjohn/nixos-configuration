@@ -58,6 +58,8 @@
           { programs.hex.enable = true; }
 
           nix-amd-ai.nixosModules.default
+          # oflm add mradermacher/gemma-4-12B-it-i1-GGUF
+          # oflm run gemma-4-it:12b
           home-manager.nixosModules.home-manager
           # gpdFanFlake.nixosModules.default # mainline kernel sinc 6.18
         ];
