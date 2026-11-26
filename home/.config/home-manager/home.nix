@@ -26,6 +26,7 @@ let
    phpstuff = pkgs.php.withExtensions ({ enabled, all }: enabled ++ [ all.imagick ]);
    # phpstuff = (php.withExtensions ({ all, enabled }: enabled ++ (with all; [ imagick redis ]))).packages.composer;
    # openjfx_jdk = pkgs.openjfx.override { withWebKit = true; };
+   nono = builtins.getFlake "github:nolabs-ai/nono";
 in
 
 {
@@ -312,6 +313,7 @@ in
     nix-bundle
     nixpkgs-fmt
     nodejs_26
+    nono.packages.${pkgs.stdenv.hostPlatform.system}.prebuilt
     oath-toolkit
     ocrmypdf
     ollama
