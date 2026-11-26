@@ -55,7 +55,7 @@
           ./ollama.nix
           ./specific/pickpocket/configuration.nix
           hex.nixosModules.hex
-          { programs.hex.enable = true; }
+          # { programs.hex.enable = true; }
 
           nix-amd-ai.nixosModules.default
           # oflm add mradermacher/gemma-4-12B-it-i1-GGUF
