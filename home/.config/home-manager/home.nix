@@ -102,6 +102,7 @@ in
         praise = "blame";
       };
       core.askpass = "";
+      init.defaultBranch = "main";
     };
     # git config --global --unset core.askpass
     # git config credential.helper 'cache --timeout=1
