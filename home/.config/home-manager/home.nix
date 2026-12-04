@@ -299,7 +299,7 @@ in
     libreoffice-fresh
     librewolf
     libgxps
-    linphone
+    unstable.linphonePackages.linphone-desktop
     lxqt.pcmanfm-qt
     mediathekview
     molly-guard
